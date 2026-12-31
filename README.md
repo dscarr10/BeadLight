@@ -20,7 +20,7 @@ BeadLight is unofficial. It isn't affiliated with GeniusGift or any bead brand.
 
 ## Use it
 
-Open the site in Chrome on Android or a computer with Bluetooth. Close the board's original app first, then tap **Connect board**. Chrome only allows Bluetooth on `https://` pages.
+Open the site in Chrome on Android, or on a computer with Bluetooth. Close the board's original app first, then tap **Connect board**. Chrome only allows Bluetooth on `https://` pages.
 
 Your gallery and bead counts stay on your device. Use **Back up**, or choose a folder, to keep a file copy.
 
@@ -36,6 +36,20 @@ The **Make** tab has three steps: **Set up** the image, colors and size, **Edit*
 | Up | Brightness (hold for power) |
 | Bottom, twice | Set the timer, in hours |
 | Bottom, once | Start the timer |
+
+### On a computer
+
+Windows wider than 1000 pixels get a layout with the pattern and its colors side by side. You can drop an image on the page or paste one with Ctrl+V.
+
+| Keys | What they do |
+|---|---|
+| V, B, G, E, I | Move, paint, fill, erase, pick |
+| + and -, or scroll | Zoom |
+| 0 | Fit the pattern to the window |
+| Drag with the right button | Move the pattern with any tool |
+| Ctrl+Z, Ctrl+Y | Undo, redo |
+| ← and → | Previous or next color while building |
+| D | Tick the current color while building |
 
 ## Boards
 
