@@ -10,6 +10,7 @@ BeadLight is unofficial. It isn't affiliated with GeniusGift or any bead brand.
 - Edits the whole pattern: paint, fill, erase, replace one color with another, pan and zoom
 - Shows your painting on the board as you go
 - Matches 5mm beads (Artkal S, Perler, Hama Midi, MARD, Nabbi), 2.6mm beads (Artkal A, C and M, Perler Mini, Hama Mini, MARD) or your own color list
+- Mixes several brands in one pattern for closer colors, and lists each color with its brand and that brand's code
 - Fits common board sizes, or any size from 8 to 130 pegs a side. No smart board is needed to plan a pattern
 - Lights each color on the board from your phone
 - Saves patterns to the board, so its screen and buttons work without the phone
