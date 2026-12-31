@@ -43,7 +43,7 @@ The **Make** tab has three steps: **Set up** the image, colors and size, **Edit*
 Open **Sprites** and load a sheet. BeadLight finds the background, splits the rest into objects, and undoes any enlargement so one sprite pixel becomes one bead.
 
 1. Choose objects and add them to the scene. Each one becomes a layer.
-2. Drag, resize, flip, turn and reorder the layers.
+2. Drag, resize, flip, turn and reorder the layers. Drag a corner to resize, holding Shift to keep proportions. Ctrl+click or drag a box to choose several, then Ctrl+G to group them and Ctrl+Shift+G to ungroup.
 3. Choose **Make bead pattern**.
 
 If objects aren't split correctly, change the joining distance, join pieces by hand, cut out a box, or set the background color. No sprite sheets are included. The sheet and scene stay in your browser.
