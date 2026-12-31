@@ -1,0 +1,21 @@
+{
+ "beadlight": 1,
+ "name": "Little heart",
+ "author": "BeadLight",
+ "brand": "MARD",
+ "w": 8,
+ "h": 7,
+ "colors": [
+  [
+   "F5",
+   "F5",
+   "#E10328"
+  ],
+  [
+   "H2",
+   "H2",
+   "#FEFFFF"
+  ]
+ ],
+ "cells": "x1,0x2,x2,0x2,x1,0x1,1x1,0x7,1x1,0x14,x1,0x6,x3,0x4,x5,0x2,x3"
+}
