@@ -14,7 +14,8 @@ BeadLight is unofficial. It isn't affiliated with GeniusGift or any bead brand.
 - Fits common board sizes, or any size from 8 to 130 pegs a side. No smart board is needed to plan a pattern
 - Lights each color on the board from your phone
 - Saves patterns to the board, so its screen and buttons work without the phone
-- Splits large designs into sections, up to 312 pegs a side
+- Splits large designs into sections, up to 640 pegs a side
+- Resizes a design to use fewer or more boards, always working from the original so no detail is lost by going back
 - Keeps a gallery, and counts beads down when you finish a pattern
 - Loads patterns other people have shared
 
